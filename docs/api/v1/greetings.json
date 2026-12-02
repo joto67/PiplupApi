@@ -1,0 +1,32 @@
+{
+  "greetings": [
+    {
+      "lang": "es",
+      "text": "¡Pip-pip-piplup! Que tengas un lindo día 🐧"
+    },
+    {
+      "lang": "es",
+      "text": "Un piplup te manda ánimo: ¡tú puedes! 💙"
+    },
+    {
+      "lang": "en",
+      "text": "Pip-pip! Have a wonderful day 🐧"
+    },
+    {
+      "lang": "en",
+      "text": "A little Piplup believes in you! 💙"
+    },
+    {
+      "lang": "ja",
+      "text": "ポッチャマ、今日もがんばろう！🐧"
+    },
+    {
+      "lang": "fr",
+      "text": "Pip-pip ! Passe une belle journée 🐧"
+    },
+    {
+      "lang": "pt",
+      "text": "Pip-pip! Tenha um ótimo dia 🐧"
+    }
+  ]
+}

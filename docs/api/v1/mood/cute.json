@@ -1,0 +1,51 @@
+{
+  "mood": "cute",
+  "count": 4,
+  "piplups": [
+    {
+      "id": 1,
+      "name": "Piplup oficial",
+      "mood": "cute",
+      "tags": [
+        "artwork",
+        "oficial"
+      ],
+      "caption": "Piplup posando con orgullo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
+    },
+    {
+      "id": 2,
+      "name": "Piplup shiny",
+      "mood": "cute",
+      "tags": [
+        "artwork",
+        "shiny"
+      ],
+      "caption": "Piplup shiny, versión azul más clarito",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/393.png"
+    },
+    {
+      "id": 3,
+      "name": "Piplup HOME",
+      "mood": "cute",
+      "tags": [
+        "3d",
+        "home"
+      ],
+      "caption": "Piplup en 3D estilo HOME",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/393.png"
+    },
+    {
+      "id": 4,
+      "name": "Piplup HOME shiny",
+      "mood": "cute",
+      "tags": [
+        "3d",
+        "home",
+        "shiny"
+      ],
+      "caption": "Piplup shiny en 3D",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/shiny/393.png"
+    }
+  ]
+}

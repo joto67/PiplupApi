@@ -1,0 +1,11 @@
+{
+  "id": 3,
+  "name": "Piplup HOME",
+  "mood": "cute",
+  "tags": [
+    "3d",
+    "home"
+  ],
+  "caption": "Piplup en 3D estilo HOME",
+  "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/393.png"
+}

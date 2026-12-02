@@ -1,0 +1,11 @@
+{
+  "id": 7,
+  "name": "Piplup pixel",
+  "mood": "retro",
+  "tags": [
+    "pixel",
+    "sprite"
+  ],
+  "caption": "Piplup pixelado clásico",
+  "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/393.png"
+}

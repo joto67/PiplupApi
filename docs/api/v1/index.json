@@ -1,0 +1,23 @@
+{
+  "name": "Piplup API",
+  "updated": "2026-12-02T19:25:54.922Z",
+  "count": 9,
+  "endpoints": [
+    "/api/v1/all.json",
+    "/api/v1/random.json",
+    "/api/v1/daily.json",
+    "/api/v1/piplup/{id}.json",
+    "/api/v1/mood/{mood}.json",
+    "/api/v1/tag/{tag}.json",
+    "/api/v1/moods.json",
+    "/api/v1/tags.json",
+    "/api/v1/facts.json",
+    "/api/v1/fact-of-the-hour.json",
+    "/api/v1/greetings.json",
+    "/api/v1/greeting-of-the-hour.json",
+    "/api/v1/info.json",
+    "/api/v1/evolution.json",
+    "/api/v1/colors.json",
+    "/api/v1/piplup.txt"
+  ]
+}

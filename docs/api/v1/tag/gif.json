@@ -1,0 +1,29 @@
+{
+  "tag": "gif",
+  "count": 2,
+  "piplups": [
+    {
+      "id": 5,
+      "name": "Piplup animado",
+      "mood": "animated",
+      "tags": [
+        "gif",
+        "animado"
+      ],
+      "caption": "Piplup en movimiento",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/393.gif"
+    },
+    {
+      "id": 6,
+      "name": "Piplup animado shiny",
+      "mood": "animated",
+      "tags": [
+        "gif",
+        "animado",
+        "shiny"
+      ],
+      "caption": "Piplup shiny en movimiento",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/showdown/shiny/393.gif"
+    }
+  ]
+}

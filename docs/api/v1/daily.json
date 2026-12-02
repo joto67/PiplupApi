@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-02",
+  "piplup": {
+    "id": 9,
+    "name": "Piplup de espaldas",
+    "mood": "retro",
+    "tags": [
+      "pixel",
+      "sprite",
+      "espalda"
+    ],
+    "caption": "Piplup de espaldas, rumbo a la aventura",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/393.png"
+  },
+  "fact": "Su línea evolutiva termina en Empoleon, de tipo Agua/Acero.",
+  "greeting": {
+    "lang": "pt",
+    "text": "Pip-pip! Tenha um ótimo dia 🐧"
+  }
+}

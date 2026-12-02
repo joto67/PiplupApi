@@ -1,0 +1,19 @@
+{
+  "chain": [
+    {
+      "dex": 393,
+      "name": "Piplup",
+      "level": null
+    },
+    {
+      "dex": 394,
+      "name": "Prinplup",
+      "level": 16
+    },
+    {
+      "dex": 395,
+      "name": "Empoleon",
+      "level": 36
+    }
+  ]
+}

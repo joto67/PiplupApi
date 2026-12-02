@@ -1,0 +1,12 @@
+{
+  "id": 8,
+  "name": "Piplup pixel shiny",
+  "mood": "retro",
+  "tags": [
+    "pixel",
+    "sprite",
+    "shiny"
+  ],
+  "caption": "Piplup shiny pixelado",
+  "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/393.png"
+}

@@ -1,0 +1,17 @@
+{
+  "tag": "oficial",
+  "count": 1,
+  "piplups": [
+    {
+      "id": 1,
+      "name": "Piplup oficial",
+      "mood": "cute",
+      "tags": [
+        "artwork",
+        "oficial"
+      ],
+      "caption": "Piplup posando con orgullo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
+    }
+  ]
+}

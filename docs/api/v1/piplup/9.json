@@ -1,0 +1,12 @@
+{
+  "id": 9,
+  "name": "Piplup de espaldas",
+  "mood": "retro",
+  "tags": [
+    "pixel",
+    "sprite",
+    "espalda"
+  ],
+  "caption": "Piplup de espaldas, rumbo a la aventura",
+  "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/393.png"
+}

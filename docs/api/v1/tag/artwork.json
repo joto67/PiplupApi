@@ -1,0 +1,28 @@
+{
+  "tag": "artwork",
+  "count": 2,
+  "piplups": [
+    {
+      "id": 1,
+      "name": "Piplup oficial",
+      "mood": "cute",
+      "tags": [
+        "artwork",
+        "oficial"
+      ],
+      "caption": "Piplup posando con orgullo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/393.png"
+    },
+    {
+      "id": 2,
+      "name": "Piplup shiny",
+      "mood": "cute",
+      "tags": [
+        "artwork",
+        "shiny"
+      ],
+      "caption": "Piplup shiny, versión azul más clarito",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/393.png"
+    }
+  ]
+}

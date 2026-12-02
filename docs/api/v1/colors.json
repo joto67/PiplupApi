@@ -1,0 +1,14 @@
+{
+  "normal": [
+    "#3F72C9",
+    "#9CC4EE",
+    "#FFFFFF",
+    "#F5C84A"
+  ],
+  "shiny": [
+    "#6FB7E9",
+    "#C9E4F7",
+    "#FFFFFF",
+    "#F5C84A"
+  ]
+}
